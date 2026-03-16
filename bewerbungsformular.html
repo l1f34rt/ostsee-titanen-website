@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Bei OSTSEE TITANEN bewerben</title>
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: Arial, sans-serif;
+    background-color: #0b0b12;
+    color: white;
+    display: flex;
+    justify-content: center;
+    align-items: flex-start;
+    min-height: 100vh;
+  }
+
+  .container {
+    max-width: 600px;
+    width: 90%;
+    padding: 40px;
+    margin-top: 50px;
+    background-color: #111;
+    border-radius: 10px;
+    box-shadow: 0 0 20px #00eaff;
+  }
+
+  h1 {
+    text-align: center;
+    color: #00eaff;
+    margin-bottom: 30px;
+  }
+
+  label {
+    display: block;
+    margin: 15px 0 5px;
+    font-weight: bold;
+  }
+
+  input, select, textarea {
+    width: 100%;
+    padding: 12px;
+    border-radius: 6px;
+    border: none;
+    margin-bottom: 15px;
+  }
+
+  textarea {
+    resize: vertical;
+    min-height: 100px;
+  }
+
+  .btn {
+    width: 100%;
+    padding: 15px;
+    background-color: #00eaff;
+    color: black;
+    font-weight: bold;
+    font-size: 16px;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: 0.3s;
+  }
+
+  .btn:hover {
+    background-color: #00b3cc;
+    box-shadow: 0 0 20px #00eaff;
+  }
+</style>
+</head>
+<body>
+<div class="container">
+  <h1>Bewirb dich bei OSTSEE TITANEN</h1>
+  <form action="https://formspree.io/f/mnqwnjdy" method="POST">
+    <label for="name">Name:</label>
+    <input type="text" id="name" name="name" placeholder="Dein Name" required>
+
+    <label for="email">E-Mail:</label>
+    <input type="email" id="email" name="email" placeholder="deine@email.de" required>
+
+    <label for="game">Spiel/Disziplin:</label>
+    <input type="text" id="game" name="game" placeholder="z.B. Valorant, Warzone" required>
+
+    <label for="experience">Erfahrung:</label>
+    <select id="experience" name="experience" required>
+      <option value="">Bitte wählen</option>
+      <option value="Anfänger">Anfänger</option>
+      <option value="Fortgeschritten">Fortgeschritten</option>
+      <option value="Profi">Profi</option>
+    </select>
+
+    <label for="message">Nachricht:</label>
+    <textarea id="message" name="message" placeholder="Erzähl uns etwas über dich..." required></textarea>
+
+    <button type="submit" class="btn">Bewerbung abschicken</button>
+  </form>
+</div>
+</body>
+</html>
+
